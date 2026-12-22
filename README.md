@@ -253,6 +253,29 @@ Christmas is the emotional framework for that journey: a time when people return
 
 ---
 
+## 🤝 **Contributing**
+
+Contributions are always welcome! Please follow these steps:
+
+1. Fork the repository.  
+2. Create a new branch (`git checkout -b feature/your-feature`).  
+3. Commit your changes (`git commit -m 'Add your message'`).  
+4. Push to the branch (`git push origin feature/your-feature`).  
+5. Open a pull request.  
+
+---
+
+## 🛡️ License
+
+This project is shared publicly for learning and inspiration purposes only.
+
+❌ You may **NOT** copy, reuse, redistribute, or modify this code.  
+✅ You may view and learn from the code.
+
+Copyright © | All rights reserved
+
+---
+
 *There will be other winters. Other photographs. Other evenings spent around a table.*
 
 **Happy Christmas, and thank you for playing All Our Decembers.**
