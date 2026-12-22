@@ -1,0 +1,1 @@
+> Assets are removed as they are too large in disk size.

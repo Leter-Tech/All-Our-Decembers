@@ -1,0 +1,19 @@
+#foreground{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;object-fit:cover}
+#cast[data-layout=seated] .character{width:28%;height:75%;bottom:0;animation:none}
+#cast[data-layout=dinner] .character{width:26%;height:76%;bottom:4%;animation:none}
+#cast[data-layout=standing] .character{animation:none}
+#cast[data-layout=cinematic]{display:none}
+#next-block{display:block;margin:1em auto;font-size:1.7cqw}
+
+body:not(.reduced) #background.cinematic{animation:chapter-pan 24s ease-out both}
+@keyframes chapter-pan{from{transform:scale(1.018)}to{transform:scale(1.045)}}
+
+/* Chapter illustrations contain the title; only the live action remains. */
+#ending.chapter-card{background-size:100% 100%;background-position:center;background-repeat:no-repeat}
+#ending.chapter-card>p,#ending.chapter-card>h2,#ending.chapter-card>#end-menu,#ending.chapter-card>[data-action=back]{display:none}
+#ending.chapter-card #next-block{position:absolute;left:50%;top:85%;transform:translateX(-50%);margin:0;padding:.15em 1.1em .25em;border:0;background:none;color:#e5c58e;font-size:2.25cqw;line-height:1.2;letter-spacing:.06em;font-style:italic;text-shadow:0 2px 8px #07120f}
+#ending.chapter-card #next-block:hover{color:#fff0cb}
+@media(max-width:700px){#ending.chapter-card #next-block{font-size:3.4cqw;top:84%}}
+
+#cast[data-layout=standing][data-count="3"] .character{width:32%}
+#cast[data-layout=standing][data-count="4"] .character{width:27%}
