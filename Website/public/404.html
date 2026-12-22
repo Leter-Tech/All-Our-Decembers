@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found — All Our Decembers</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<style>
+@font-face{font-family:December;src:url('assets/CormorantGaramond.ttf') format('truetype');font-style:normal;font-weight:300 700;font-display:swap}
+@font-face{font-family:December;src:url('assets/CormorantGaramond-Italic.ttf') format('truetype');font-style:italic;font-weight:300 700;font-display:swap}
+:root{color-scheme:dark;--cream:#f1e3c6}
+*{box-sizing:border-box}
+body{margin:0;background:#100f10;color:var(--cream);font-family:December,Georgia,'Times New Roman',serif;height:100dvh;display:grid;place-items:center;overflow:hidden}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid #e6c38f;outline-offset:4px}
+#stage{width:min(100vw,177.7778dvh);aspect-ratio:16/9;position:relative;overflow:hidden;background:#151212;container-type:inline-size}
+#background,#menu,.vignette{position:absolute;inset:0}
+#background{background:url('/assets/HOME-ensemble.webp') center/cover no-repeat}
+.vignette{pointer-events:none;background:radial-gradient(ellipse at 50% 40%,transparent 35%,#18100d55 100%)}
+#menu{background:linear-gradient(90deg,#151814e8 0%,#151814bd 32%,#10161118 75%)}
+.menu-copy{position:absolute;left:9%;top:16%;width:47%}
+h1{font-weight:400;font-size:6.5cqw;line-height:1.03;margin:0;letter-spacing:-.045em;text-shadow:0 3px 20px #0008}
+h1 em{font-weight:400;font-style:italic;color:#e3c39c}
+.rule{width:75%;margin-top:1.5cqw;text-align:center;font-size:2cqw;color:#b69869;display:flex;align-items:center;gap:1cqw}
+.rule:before,.rule:after{content:'';height:1px;background:#b6986955;flex:1}
+.missing{margin:1.6cqw 0 0;font-size:1.15cqw;letter-spacing:.36em;text-transform:uppercase;color:#d2b98e}
+.note{margin:.7cqw 0 0;max-width:28ch;font-size:1.7cqw;font-style:italic;font-weight:400;line-height:1.35;color:#f1e3c6;text-shadow:0 2px 12px #0008}
+nav{margin-top:1.8cqw}
+nav a{display:inline-block;font-size:1.65cqw;padding:.35cqw 0;transition:color .2s,transform .2s}
+nav a:hover{transform:translateX(5px);color:#fff2d5}
+nav a:hover:before{content:'› ';color:#ddc095}
+</style>
+</head>
+<body>
+<main id="stage" aria-label="Page not found">
+<div id="background"></div>
+<div class="vignette"></div>
+<section id="menu">
+<div class="menu-copy">
+<h1>All Our<br><em>Decembers</em></h1>
+<div class="rule" aria-hidden="true">❦</div>
+<p class="missing">404</p>
+<p class="note">This page has gone missing.</p>
+<nav><a href="/index.html">Return home</a></nav>
+</div>
+</section>
+</main>
+</body>
+</html>
